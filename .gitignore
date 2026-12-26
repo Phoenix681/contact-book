@@ -1,0 +1,4 @@
+.contact-book-venv/
+.env
+*.db
+__pycache__
