@@ -21,7 +21,7 @@ class Contact(Base):
     __tablename__ = "contacts"
     __table_args__ = (
         CheckConstraint(
-            "category IN ('family', 'friend', 'colleague', 'other')",
+            "category IN ('family', 'friend', 'work', 'other')",
             name="check_category_valid",
         ),
         Index("ix_contacts_usser_name", "user_id", "name"),
