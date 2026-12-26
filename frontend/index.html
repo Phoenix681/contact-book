@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Book</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header>
+        <h1>Contact Book</h1>
+        <nav id="user-nav" hidden>
+            <span id="user-name"></span>
+            <button id="logout-button" class="secondary">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <p id="message" role="status" hidden></p>
+
+        <section id="auth-view" class="card narrow" hidden>
+            <div class="tabs">
+                <button id="login-tab" class="active">Login</button>
+                <button id="register-tab">Register</button>
+            </div>
+
+            <form id="login-form">
+                <label>Email <input type="email" name="username" required></label>
+                <label>Password <input type="password" name="password" required></label>
+                <button type="submit">Login</button>
+            </form>
+
+            <form id="register-form" hidden>
+                <label>Name <input maxlength="100" name="name" required></label>
+                <label>Email <input type="email" name="email" required></label>
+                <label>Password <input type="password" name="password" required minlength="8" maxlength="128"></label>
+                <button type="submit">Create Account</button>
+            </form>
+        </section>
+
+        <section id="app-view" hidden>
+            <p>You're logged in. Contacts come in the next stage.</p>
+        </section>
+    </main>
+
+    <script src="/js/api.js" defer></script>
+    <script src="/js/auth.js" defer></script>
+    <script src="/js/contacts.js" defer></script>
+  </body>
+</html>
