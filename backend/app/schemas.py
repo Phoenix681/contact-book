@@ -50,7 +50,7 @@ class ContactUpdate(BaseModel):
             raise ValueError("Field cannot be null")
         return v
 
-class ContactOut(BaseModel):
+class ContactOut(ContactCreate):
     model_config = ConfigDict(from_attribute=True)
 
     id: int

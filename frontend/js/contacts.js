@@ -42,10 +42,10 @@ async function deleteContact(contact) {
 }
 
 function contactCard(contact) {
-  const info = element("div", "");
+  const info = element("div", "", "info");
   info.append(element("strong", contact.name));
   for (const value of [contact.email, contact.phone, contact.company]) {
-    if (value) info.append(element("div", value));
+    if (value) info.append(element("span", value));
   }
 
   const edit = element("button", "Edit", "secondary");
@@ -55,6 +55,7 @@ function contactCard(contact) {
 
   const actions = element("div", "", "actions");
   actions.append(edit, remove);
+
   const card = element("div", "", "card contact");
   card.append(info, actions);
   return card;
