@@ -15,7 +15,7 @@ class UserLogin(BaseModel):
     password: str = Field(min_length=3, max_length=128)
 
 class UserOut(BaseModel):
-    model_config = ConfigDict(from_attribute=True)
+    model_config = ConfigDict(from_attributes=True)
 
     id: int
     name: str
@@ -51,7 +51,7 @@ class ContactUpdate(BaseModel):
         return v
 
 class ContactOut(ContactCreate):
-    model_config = ConfigDict(from_attribute=True)
+    model_config = ConfigDict(from_attributes=True)
 
     id: int
     created_at: datetime
