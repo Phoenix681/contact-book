@@ -25,7 +25,7 @@ class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
 
-Category = Literal["family", "friend", "work", "other"]
+Category = Literal["family", "friend", "colleague", "other"]
 Phone = Annotated[str, StringConstraints(strip_whitespace=True, pattern=r"^\+?\d{7,15}$")]
 Company = Annotated[str, StringConstraints(strip_whitespace=True, max_length=100)]
 
